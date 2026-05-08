@@ -1,0 +1,1 @@
+# Patron Diseño State
